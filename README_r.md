@@ -7,3 +7,8 @@ Commit your current work.
 Switch to your local main branch: git checkout main
 Pull from the original: git pull upstream main
 Merge those into your custom branch: git checkout my-custom-feature -> git merge main
+
+    git checkout main
+    git pull upstream main
+    git checkout my-custom-feature
+    git merge main
